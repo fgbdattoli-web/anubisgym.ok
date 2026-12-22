@@ -98,7 +98,7 @@ html.motion-ready .reveal-on-scroll.is-visible { opacity: 1; transform: translat
 .has-video .placeholder-text { z-index: 2; padding: 7px 10px; background: rgba(9, 13, 24, .76); color: #d8deea; }
 .coach-card:hover .coach-photo, .coach-card:active .coach-photo { transform: scale(1.07); }
 .coach-video { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .25s ease; }
-.has-video:hover .coach-video, .has-video.is-playing .coach-video { opacity: 1; }
+.has-video:hover .coach-video, .has-video.is-playing .coach-video, .has-video .coach-video { opacity: 1; }
 .video-only .coach-video { opacity: 1; }
 .has-video .live-badge { z-index: 2; }
 .has-video .placeholder-text { z-index: 2; }
