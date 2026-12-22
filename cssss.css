@@ -83,6 +83,33 @@ html.motion-ready .reveal-on-scroll.is-visible { opacity: 1; transform: translat
 .hour-card:hover, .product-card:hover { transform: translateY(-4px); border-color: rgba(243, 182, 62, .45); }
 
 .section-wrap { width: min(1120px, 84%); margin: 0 auto; }
+.coaches-section { padding: 28px 0 12px; }
+.coaches-heading { margin-bottom: 28px; }
+.coaches-heading h2 { margin: 13px 0 0; font-size: clamp(43px, 5vw, 62px); line-height: .98; text-transform: uppercase; }
+.coaches-heading h2 span { color: var(--gold); }
+.coaches-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+.coach-card { overflow: hidden; background: var(--panel); border: 1px solid var(--line); transition: transform .25s ease, border-color .25s ease; }
+.coach-card:hover { transform: translateY(-4px); border-color: rgba(243, 182, 62, .45); }
+.live-photo-placeholder { min-height: 190px; display: grid; place-items: center; position: relative; color: #8e98a8; background: repeating-linear-gradient(135deg, #182235 0, #182235 10px, #141d2d 10px, #141d2d 20px); }
+.live-photo-placeholder.has-photo { overflow: hidden; display: block; }
+.live-photo-placeholder.has-photo::before { display: none; }
+.coach-photo { width: 100%; height: 190px; display: block; object-fit: cover; object-position: center; transition: transform 1.2s ease; }
+.coach-poster { width: 100%; height: 190px; display: block; object-fit: cover; object-position: center; }
+.has-video .placeholder-text { z-index: 2; padding: 7px 10px; background: rgba(9, 13, 24, .76); color: #d8deea; }
+.coach-card:hover .coach-photo, .coach-card:active .coach-photo { transform: scale(1.07); }
+.coach-video { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .25s ease; }
+.has-video:hover .coach-video, .has-video.is-playing .coach-video { opacity: 1; }
+.video-only .coach-video { opacity: 1; }
+.has-video .live-badge { z-index: 2; }
+.has-video .placeholder-text { z-index: 2; }
+.live-badge { position: absolute; top: 15px; left: 15px; z-index: 1; padding: 4px 7px; border: 1px solid var(--gold); border-radius: 4px; color: var(--gold); background: rgba(9, 13, 24, .72); font-size: 9px; font-weight: 700; letter-spacing: .12em; }
+.live-photo-placeholder::before { width: 44px; height: 44px; border: 1px solid var(--gold); border-radius: 50%; content: ""; }
+.live-photo-placeholder::after { position: absolute; top: 15px; left: 15px; padding: 4px 7px; border: 1px solid var(--gold); border-radius: 4px; color: var(--gold); content: "LIVE"; font-size: 9px; font-weight: 700; letter-spacing: .12em; }
+.placeholder-text { position: absolute; bottom: 18px; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+.coach-info { padding: 16px 18px 18px; }
+.coach-info p { margin: 0 0 7px; color: #9ca5b4; font-size: 9px; letter-spacing: .15em; }
+.coach-info h3 { margin: 0; font-family: "Barlow Condensed", Impact, sans-serif; font-size: 30px; text-transform: uppercase; }
+.coach-info .coach-services { margin-top: 10px; color: #c0c8d6; font-size: 11px; line-height: 1.5; letter-spacing: 0; }
 .hours-section { padding-top: 92px; padding-bottom: 92px; }
 .section-heading { margin-bottom: 37px; }
 .section-heading h2, .visit-copy h2, .reviews-intro h2 { margin: 13px 0 0; font-size: clamp(43px, 5vw, 62px); line-height: .98; text-transform: uppercase; }
@@ -242,6 +269,7 @@ html.motion-ready .reveal-on-scroll.is-visible { opacity: 1; transform: translat
   .hero-index { display: none; }
   .section-wrap { width: 84%; }
   .hours-section, .visit-section { padding-top: 68px; padding-bottom: 68px; }
+  .coaches-grid { grid-template-columns: 1fr 1fr; }
   .hours-grid { grid-template-columns: 1fr; }
   .hour-card { min-height: 150px; }
   .hour-card h3 { margin-top: 20px; }
@@ -268,6 +296,7 @@ html.motion-ready .reveal-on-scroll.is-visible { opacity: 1; transform: translat
   .hero-note { flex-wrap: wrap; margin-top: 34px; font-size: 8px; }
   .mark-ring { width: 125px; }
   .hours-section, .visit-section { padding-top: 54px; padding-bottom: 54px; }
+  .coaches-grid { grid-template-columns: 1fr; }
   .section-heading h2, .visit-copy h2, .reviews-intro h2 { font-size: clamp(36px, 10vw, 46px); }
   .hour-card { min-height: 136px; padding: 18px; }
   .hour-card h3 { font-size: clamp(26px, 8vw, 34px); }
