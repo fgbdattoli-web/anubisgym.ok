@@ -45,7 +45,7 @@ button, input, textarea { font: inherit; }
 .live-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 12px rgba(243, 182, 62, .6); vertical-align: 1px; }
 .live-dot { animation: dotPulse 2.4s ease-in-out infinite; }
 h1, h2, h3, p { margin-top: 0; }
-.hero h1, .section-heading h2, .visit-copy h2, .reviews-intro h2, .contact-inner h2 { font-family: "Barlow Condensed", Impact, sans-serif; font-weight: 800; letter-spacing: -.025em; }
+.hero h1, .coaches-heading h2, .section-heading h2, .visit-copy h2, .reviews-intro h2, .contact-inner h2 { font-family: "Barlow Condensed", Impact, sans-serif; font-weight: 800; letter-spacing: -.025em; }
 .hero h1 { margin: 22px 0 17px; font-size: clamp(58px, 7vw, 94px); line-height: .92; text-transform: uppercase; }
 .hero h1 span, h2 span { color: var(--gold); }
 .hero-description, .section-description { max-width: 430px; color: var(--muted); line-height: 1.8; font-size: 14px; }
@@ -307,10 +307,12 @@ html.motion-ready .reveal-on-scroll.is-visible { opacity: 1; transform: translat
   .schedule-table th, .schedule-table td { padding: 10px 8px; font-size: 10px; }
   .person-tag { padding: 2px 5px; font-size: 9px; }
   .product-grid { grid-template-columns: 1fr; }
-  .clothing-grid { grid-template-columns: 1fr; }
+  .clothing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .product-aside { grid-column: auto; }
   .product-card { min-height: 0; padding: 19px; }
-  .clothing-card > img { height: 310px; }
+  .clothing-card > img { height: 180px; }
+  .clothing-card-copy { padding: 13px 12px 15px; }
+  .clothing-card-copy h3 { font-size: 21px; }
   .points-section { padding: 54px 0; }
   .points-rewards { grid-template-columns: 1fr; }
   .points-card { min-height: 150px; }
